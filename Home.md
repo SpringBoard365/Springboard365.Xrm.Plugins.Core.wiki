@@ -2,12 +2,7 @@
 
 ##Installing Package from NuGet
 
-> Hey
-> hey
-> hey
-> hey
-
-##Examples
+##Plugin Examples
 
 ###Entity Plugin
 
