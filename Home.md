@@ -2,6 +2,7 @@
 
 ##Installing Package from NuGet
 
+![Install-Package DSmall.DynamicsCrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmall.DynamicsCrm.Plugins.Core/master/DSmall.DynamicsCrm.Plugins.Core/Nuget/packageImage.png?token=ACdDGziyj8-Qpbl1lVF-_HYCtv_2ZaWEks5VQPynwA%3D%3D)
 ##Plugin Examples
 
 ###Entity Plugin
