@@ -2,7 +2,7 @@
 
 ##Installing Package from NuGet
 
-![Install-Package DSmall.DynamicsCrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmall.DynamicsCrm.Plugins.Core/master/DSmall.DynamicsCrm.Plugins.Core/Nuget/packageImage.png)
+![Install-Package DSmall.DynamicsCrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmallWikiImages/master/InstallPackage_DSmall-Plugin-Core.png)
 ##Plugin Examples
 
 ###Entity Plugin
@@ -45,3 +45,17 @@
         }
     }
 ---
+###Set State Plugin
+
+    public class PostContactSetState : SetStatePlugin
+    {
+        public abstract void Execute(
+            IOrganizationService organizationService,
+            IPluginExecutionContext pluginExecutionContext,
+            ITracingService tracingService,
+            EntityReference entityMoniker,
+            OptionSetValue state,
+            OptionSetValue status);
+        {
+        }
+    }
