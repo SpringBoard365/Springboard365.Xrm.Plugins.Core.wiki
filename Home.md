@@ -3,6 +3,7 @@
 ##Installing Package from NuGet
 
 ![Install-Package Springboard365.Xrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmallWikiImages/master/InstallPackage_DSmall-Plugin-Core.png)
+
 ##Plugin Examples
 
 ###Entity Plugin
