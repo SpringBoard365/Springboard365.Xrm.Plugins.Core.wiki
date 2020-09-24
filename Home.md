@@ -2,7 +2,7 @@
 
 ## Installing Package from NuGet
 
-![Install-Package Springboard365.Xrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmallWikiImages/master/InstallPackage_DSmall-Plugin-Core.png)
+![Install-Package Springboard365.Xrm.Plugins.Core](https://raw.githubusercontent.com/Springboard365.Xrm.Plugins.Core/master/Springboard365.Xrm.Plugins.Core/Nuget/packageImage.png)
 
 ## Plugin Examples
 
