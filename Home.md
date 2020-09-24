@@ -2,7 +2,7 @@
 
 ## Installing Package from NuGet
 
-![Install-Package Springboard365.Xrm.Plugins.Core](https://raw.githubusercontent.com/Springboard365.Xrm.Plugins.Core/master/Springboard365.Xrm.Plugins.Core/Nuget/packageImage.png)
+![Install-Package Springboard365.Xrm.Plugins.Core](https://github.com/SpringBoard365/Springboard365.Xrm.Plugins.Core/raw/master/Springboard365.Xrm.Plugins.Core/Nuget/packageImage.png)
 
 ## Plugin Examples
 
