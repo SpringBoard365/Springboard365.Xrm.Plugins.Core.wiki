@@ -1,8 +1,8 @@
-#Welcome to the DSmall.DynamicsCrm.Plugins.Core wiki!
+#Welcome to the Springboard365.Xrm.Plugins.Core wiki!
 
 ##Installing Package from NuGet
 
-![Install-Package DSmall.DynamicsCrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmallWikiImages/master/InstallPackage_DSmall-Plugin-Core.png)
+![Install-Package Springboard365.Xrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmallWikiImages/master/InstallPackage_DSmall-Plugin-Core.png)
 ##Plugin Examples
 
 ###Entity Plugin
