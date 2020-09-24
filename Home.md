@@ -1,12 +1,12 @@
-#Welcome to the Springboard365.Xrm.Plugins.Core wiki!
+# Welcome to the Springboard365.Xrm.Plugins.Core wiki!
 
-##Installing Package from NuGet
+## Installing Package from NuGet
 
 ![Install-Package Springboard365.Xrm.Plugins.Core](https://raw.githubusercontent.com/Davesmall28/DSmallWikiImages/master/InstallPackage_DSmall-Plugin-Core.png)
 
-##Plugin Examples
+## Plugin Examples
 
-###Entity Plugin
+### Entity Plugin
 
     public class PostContactCreate : EntityPlugin
     {
@@ -19,7 +19,7 @@
         }
     }
 ---
-###Plugin
+### Plugin
 
     public class PostContactUpdate : Plugin
     {
@@ -31,7 +31,7 @@
         }
     }
 ---
-###Merge Plugin
+### Merge Plugin
 
     public class PostContactMerge : MergePlugin
     {
@@ -46,7 +46,7 @@
         }
     }
 ---
-###Set State Plugin
+### Set State Plugin
 
     public class PostContactSetState : SetStatePlugin
     {
